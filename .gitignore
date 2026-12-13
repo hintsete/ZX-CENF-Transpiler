@@ -1,4 +1,5 @@
-data/toy/*.qasm
+.venv/
+.venv-qaoa-pilot/
 venv/
 __pycache__/
 *.pyc
@@ -10,6 +11,15 @@ build/
 .ruff_cache/
 .env
 .ipynb_checkpoints/
-data/track1_results/
+
+# Local datasets, trained models, and evaluation outputs are reproducible
+# artifacts. Versioned benchmark definitions belong under benchmarks/.
+data/
+artifacts/
 phase_f_result.txt
-data/track3_results/
+
+.coverage
+htmlcov/
+
+# Local planning, decision, and guidance documents.
+*.md
